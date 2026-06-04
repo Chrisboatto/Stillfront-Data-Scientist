@@ -1,4 +1,4 @@
-# Data Scientist (Marketing) Take-Home Assessment
+# Data Scientist Mock Responsibilities
 
 ## Overview
 
